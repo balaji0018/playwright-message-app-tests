@@ -3,7 +3,6 @@
 ## 🚀 Tech Stack
 - Playwright
 - JavaScript
-- Page Object Model (POM)
 
 ## 📌 Features Tested
 - Post multiple messages
